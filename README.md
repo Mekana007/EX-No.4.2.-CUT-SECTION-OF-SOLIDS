@@ -1,50 +1,87 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
 
-## AIM: 
+## DATE: 02-12-2026
+
+## AIM:
+
 To create the solid model from given drawing and section the solid model
 
-## REQUIREMENTS: 
+## REQUIREMENTS:
+
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+### STEP 1:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Open Fusion 360 and create a new design. Select the Front plane using the Create Sketch option to begin drawing the profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+![Create Sketch](createsketch.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### STEP 2:
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+Draw the half-sectional profile of the given model using the Line and Arc tools. Include the curved bowl, narrow stem and circular base according to the given dimensions.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+### STEP 3:
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+Draw the inner curved profile of the bowl to obtain the required hollow shape. Use the Trim and other sketch modification tools to remove the unwanted lines.
 
-7.Use extrude option to convert 3D model from sketch
+![Modify Sketch](modifysketch.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+### STEP 4:
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+Apply the required constraints to maintain the shape of the sketch. Check the dimensions using the Measure option under Inspect.
+
+![Constraints](constraints.png)
+
+![Inspect Tool](inspect.png)
+
+### STEP 5:
+
+Draw a centre line to act as the axis of rotation. After completing the required profile, click on Finish Sketch.
+
+![Finish Sketch](finish%20sketch.png)
+
+### STEP 6:
+
+Select the Revolve option from the Solid Create menu. Choose the required profile and axis, then set the angle to 360 degrees to create the solid model.
+
+![Revolve Tool](createsol.png)
+
+### STEP 7:
+
+Check the hollow portion, stem and base of the completed model. Use Section Analysis to view the internal shape of the solid.
+
+### STEP 8:
+
+After completing the model, switch to the Drawing workspace by selecting Drawing from Design.
+
+![Drawing Mode](design.png)
+
+### STEP 9:
+
+Select ISO standard, millimetres as the unit and A3 as the sheet size. Arrange the required views, add the dimensions and save the completed drawing.
+
+![Create Drawing](createdesign.png)
 
 ## INPUT:
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+![Given Drawing](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
 
+### 3D SOLID MODEL
+
+![Final 3D Model](3d8.png)
+
+### ENGINEERING DRAWING
+
+![Final Engineering Drawing](design88.png)
 
 ## RESULT:
-Thus, the cut section for solid model is created.
 
+Thus, the cut section for solid model is created.
 
